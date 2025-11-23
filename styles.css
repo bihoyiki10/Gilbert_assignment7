@@ -1,0 +1,46 @@
+/* styles.css - simple FB-inspired look */
+*{box-sizing:border-box;font-family: Arial, Helvetica, sans-serif}
+body { background: #f0f2f5; margin:0; padding:0; color:#1c1e21; }
+.container { display:flex; align-items:center; justify-content:center; min-height:100vh; gap:40px; padding:20px; }
+
+/* left column with logo and tagline */
+.left {
+  max-width:480px;
+}
+.left img.logo { width:220px; display:block; margin-bottom:16px; }
+.left h1 { color:#1877f2; font-size:56px; margin:0 0 8px 0; font-weight:800; }
+.left p { font-size:20px; color:#4b5563; }
+
+/* card */
+.card {
+  width:380px;
+  background:#fff;
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  padding:18px;
+}
+
+/* form controls */
+.input { width:100%; padding:12px 14px; border:1px solid #ccd0d5; border-radius:6px; margin-bottom:12px; font-size:15px; }
+.btn { display:inline-block; padding:12px 18px; border-radius:6px; border:none; cursor:pointer; font-weight:700; font-size:16px; }
+.btn-primary { background:#1877f2; color:white; width:100%; }
+.btn-green { background:#28a745; color:white; width:100%; }
+.google-btn { background:white; border:1px solid #dadde1; width:100%; padding:10px; display:flex; align-items:center; justify-content:center; gap:8px; }
+
+/* error message */
+.error { color:#c53030; background: #fff6f6; border:1px solid #f5c6c6; padding:10px; border-radius:6px; margin-bottom:10px; }
+
+/* link text */
+.small-link { text-align:center; display:block; margin-top:12px; color:#1877f2; text-decoration:none; }
+
+/* students table */
+.table { width:100%; border-collapse:collapse; margin-top:14px; }
+.table th, .table td { padding:8px 10px; border-bottom:1px solid #e6e6e6; text-align:left; }
+.actions a { margin-right:8px; text-decoration:none; }
+
+.footer-small { text-align:center; color:#6b7280; font-size:13px; margin-top:10px; }
+
+@media (max-width:880px){
+  .container{flex-direction:column; padding-top:40px}
+  .left{order:2;text-align:center}
+}
